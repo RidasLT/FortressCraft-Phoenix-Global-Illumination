@@ -1,0 +1,8 @@
+module : PASS 2128 integrated adapter checks (Unity stubs)
+world : PASS 75 synthetic world checks
+share : TOTAL pass=74 fail=0
+layout : TOTAL pass=224 fail=0
+eye : TOTAL pass=278 fail=0
+livetool : TOTAL pass=15 fail=0
+build :     0 Warning(s)     0 Error(s)
+FAILURES 0

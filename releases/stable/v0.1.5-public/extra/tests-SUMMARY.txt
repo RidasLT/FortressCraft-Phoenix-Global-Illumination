@@ -1,0 +1,9 @@
+edition : Public
+encoding : TOTAL fail=0
+module : PASS 48943 integrated adapter checks (Unity stubs)
+world : PASS 413 synthetic world checks
+share : TOTAL pass=128 fail=0
+layout : TOTAL pass=278 fail=0
+build :     0 Warning(s)     0 Error(s)
+dll : 0992B2CA12DB6B1540280745605FB0EEC9DE4C55413B62DC74CCA2E9DF2ACF2A
+FAILURES 0

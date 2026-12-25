@@ -1,0 +1,9 @@
+encoding : TOTAL fail=0
+module : PASS 2782 integrated adapter checks (Unity stubs)
+world : PASS 401 synthetic world checks
+share : TOTAL pass=74 fail=0
+layout : TOTAL pass=244 fail=0
+eye : TOTAL pass=297 fail=0
+livetool : TOTAL pass=16 fail=0
+build :     0 Warning(s)     0 Error(s)
+FAILURES 0

@@ -1,0 +1,23 @@
+section 2 exit=0
+section 4 exit=0
+section 1 exit=0
+section 6 exit=0
+section 3 exit=0
+section 9 exit=0
+section 7 exit=0
+section 5 exit=0
+section 8 exit=0
+section 12 exit=0
+section 10 exit=0
+section 17 exit=0
+section 16 exit=0
+section 14 exit=0
+section 15 exit=0
+section 11 exit=0
+section 13 exit=0
+diagnose exit=0
+ACCEPTANCE pass=130 fail=0
+DIAGNOSE TOTAL pass=23 fail=0
+SHADERS PASS reference: TOTAL pass=153 fail=0 seconds=18.9
+SHADERS pass=28 fail=0
+DXBC dxbc files 10 of 10, different from 0.3.13: 0

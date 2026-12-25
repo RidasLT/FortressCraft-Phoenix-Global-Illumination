@@ -1,0 +1,90 @@
+[h1]🔶 PHOENIX GLOBAL ILLUMINATION[/h1]
+
+Experience FortressCraft Phoenix with enhanced lighting, natural eye adaptation and improved visual quality.
+
+Designed to create a more immersive atmosphere in underground caves, industrial bases and illuminated environments.
+
+[h2]✨ MAIN FEATURES[/h2]
+
+🌐 [b]Global Illumination[/b] — indirect lighting and coloured light bounce.
+
+💡 [b]GI Light Falloff[/b] — adjustable light attenuation over distance.
+
+👁️ [b]Eye Adaptation[/b] — smooth transitions between bright and dark environments.
+
+🌙 [b]Natural Vision[/b] — natural visual adjustments in low-light environments.
+
+🌟 [b]Adaptive Light Glare[/b] — reduces excessive brightness from glowing plants and mushrooms as you approach them.
+
+🔆 [b]Glare Reduction[/b] — adjustable brightness reduction.
+
+📏 [b]Activation Distance[/b] — controls the distance at which glare reduction begins.
+
+🎛️ [b]Graphics Settings[/b] — adjustable GI intensity, ray count, resolution, trace distance, softness and stability.
+
+🔗 [b]Share Settings[/b] — export, import and share your preferred graphics configuration.
+
+🔄 [b]Restore Game Defaults[/b] — restore supported graphics settings.
+
+[h2]🎮 HOW TO USE[/h2]
+
+[list]
+[*]Subscribe to the mod.
+[*]Enable Phoenix Global Illumination in the Mods menu.
+[*]Press [b]NUM *[/b] to open the graphics settings menu.
+[*]Switch on the effects you want. All of them are off after the first installation.
+[/list]
+
+[h2]🖥️ TESTED HARDWARE[/h2]
+
+[list]
+[*]🎮 [b]GPU:[/b] NVIDIA GeForce RTX 4090 — 24 GB
+[*]⚙️ [b]CPU:[/b] Intel Core i9-10900K
+[*]💾 [b]RAM:[/b] 64 GB
+[*]🖥️ [b]Display:[/b] ASUS ROG Swift PG42UQ OLED
+[*]📺 [b]Resolution:[/b] 3840 × 2160 (4K)
+[*]🪟 [b]OS:[/b] Windows 11 Pro
+[*]⚡ [b]Graphics API:[/b] DirectX 12
+[*]🛠️ [b]Engine:[/b] Unity 6.2
+[/list]
+
+[h2]🧪 TESTING CONDITIONS[/h2]
+
+The original game's graphics settings were kept at their default values, with one exception:
+
+[list]
+[*]✅ Default game graphics settings
+[*]❌ Fog disabled
+[*]✅ 4K resolution
+[/list]
+
+The mod's own graphics settings were adjusted during testing to evaluate visual quality, stability and performance.
+
+[h2]🚀 PERFORMANCE[/h2]
+
+Performance depends on your hardware, world complexity and selected GI quality settings.
+
+For better performance, reduce the GI resolution or ray count.
+
+[h2]⚠️ COMPATIBILITY[/h2]
+
+[list]
+[*]Tested with FortressCraft Phoenix 1.00d Early Access.
+[*]Currently supports local single-player worlds.
+[*]Stable 60 FPS at 4K is not guaranteed.
+[*]Other GPU configurations have not been extensively tested.
+[*]Uses compute-shader-based Global Illumination, not hardware RTX Ray Tracing or Path Tracing.
+[/list]
+
+[h2]📦 RELEASE INFORMATION[/h2]
+
+[list]
+[*]🟢 [b]Version:[/b] 0.1.5 Stable — Public Edition
+[*]👤 [b]Author:[/b] InferSSD
+[/list]
+
+Future updates may introduce further visual improvements, performance optimizations and interface enhancements.
+
+⭐ Enjoy the mod? Consider leaving a rating on Steam Workshop.
+
+[b]Experience FortressCraft Phoenix in a new light.[/b]
