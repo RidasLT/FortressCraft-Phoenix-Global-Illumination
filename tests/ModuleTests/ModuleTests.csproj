@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>Exe</OutputType></PropertyGroup>
+<ItemGroup><Compile Include="../../src/menu/Contract.cs;../../src/menu/MenuState.cs;../../src/menu/Layout.cs;../../src/settings/MasterSwitch.cs;../../src/settings/ShareCode.cs;../../src/gi/Settings.cs;../../src/gi/Rules.cs;../../src/gi/Pool.cs;../../src/gi/LightMath.cs;../../src/gi/Change.cs;../../src/gi/Falloff.cs;../../src/gi/Center.cs;../../src/shaders/PhoenixUltraGI/Editor/PhoenixShaderContract.cs"/></ItemGroup>
+</Project>

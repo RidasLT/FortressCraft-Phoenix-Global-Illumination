@@ -1,0 +1,8 @@
+# Every file is stored byte for byte. Line endings differ between files, and released DLLs, hashes
+# and the encoding check depend on the exact bytes. Never enable conversion.
+* -text
+*.dxbc binary
+*.bundle binary
+*.jpg binary
+*.png binary
+src/shaders/PhoenixUltraGI/**/*.compute linguist-language=HLSL

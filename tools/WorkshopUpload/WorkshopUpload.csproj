@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Creates and fills the Workshop item of the Public Edition. Only on the owner's request, see AGENTS.md. -->
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <PlatformTarget>x64</PlatformTarget>
+    <RollForward>Major</RollForward>
+    <BaseIntermediateOutputPath>..\..\build\obj\WorkshopUpload\</BaseIntermediateOutputPath>
+    <OutputPath>..\..\build\bin\WorkshopUpload\</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- The game's own Steamworks.NET and steam_api64, used from the local installation. -->
+    <Reference Include="com.rlabrecque.steamworks.net"><HintPath>$(GamePath)\FortressCraftPhoenix_Data\Managed\com.rlabrecque.steamworks.net.dll</HintPath></Reference>
+    <None Include="$(GamePath)\FortressCraftPhoenix_Data\Plugins\x86_64\steam_api64.dll" CopyToOutputDirectory="PreserveNewest" Link="steam_api64.dll" />
+    <None Include="steam_appid.txt" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

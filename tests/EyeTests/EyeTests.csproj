@@ -1,0 +1,4 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup><TargetFramework>net10.0</TargetFramework><OutputType>Exe</OutputType><TreatWarningsAsErrors>true</TreatWarningsAsErrors><EnableDefaultCompileItems>false</EnableDefaultCompileItems></PropertyGroup>
+<ItemGroup><Compile Include="*.cs;../../src/exposure/*.cs;../../src/settings/SettingsState.cs;../../src/settings/ShareCode.cs;../../src/menu/Contract.cs;../../src/diagnostics/LiveSession.cs;../../src/diagnostics/LiveNotes.cs;../../src/diagnostics/StepCost.cs" Exclude="../../src/exposure/ExposureHistory.cs;../../src/exposure/SceneMeter.cs;../../src/exposure/ExposureReader.cs;../../src/exposure/PlantFinder.cs"/></ItemGroup>
+</Project>

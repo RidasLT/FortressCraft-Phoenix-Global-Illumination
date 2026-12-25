@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.1</TargetFramework>
+    <LangVersion>9.0</LangVersion>
+    <Version>0.1.5</Version>
+    <AssemblyName>InferSSD.PhoenixGlobalIllumination</AssemblyName>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <DebugType>none</DebugType> <!-- no local paths in the shipped DLL -->
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <GamePath Condition="'$(GamePath)'==''">X:\Steam\steamapps\common\FortressCraft  Phoenix</GamePath>
+    <Managed>$(GamePath)\FortressCraftPhoenix_Data\Managed</Managed>
+  </PropertyGroup>
+  <!-- One source, two editions. Development is the default and has Live Tuning. "-p:Edition=Public" builds the Steam Workshop edition:
+       src/diagnostics/ and the message card are not compiled, and PUBLIC_EDITION leaves out what the other files say about them. -->
+  <PropertyGroup Condition="'$(Edition)'=='Public'">
+    <InformationalVersion>$(Version) Public Edition</InformationalVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- shaders/PhoenixUltraGI is a Unity asset tree. Only its contract file belongs to the plugin. -->
+    <Compile Include="*.cs;menu/*.cs;gi/*.cs;exposure/*.cs;settings/*.cs;diagnostics/*.cs;shaders/loader/*.cs;shaders/PhoenixUltraGI/Editor/PhoenixShaderContract.cs" />
+    <Compile Remove="diagnostics/*.cs;menu/LiveCard.cs" Condition="'$(Edition)'=='Public'" />
+    <!-- The game's own assemblies are referenced in place and never copied. -->
+    <Reference Include="$(Managed)\Assembly-CSharp.dll;$(Managed)\UnityEngine.dll;$(Managed)\UnityEngine.CoreModule.dll;$(Managed)\UnityEngine.IMGUIModule.dll;$(Managed)\UnityEngine.UIElementsModule.dll;$(Managed)\UnityEngine.TextRenderingModule.dll;$(Managed)\UnityEngine.AssetBundleModule.dll;$(Managed)\UnityEngine.ScreenCaptureModule.dll;$(Managed)\Unity.RenderPipelines.Core.Runtime.dll;$(Managed)\Unity.RenderPipelines.HighDefinition.Runtime.dll;$(Managed)\Unity.RenderPipelines.HighDefinition.Config.Runtime.dll" Private="false" />
+  </ItemGroup>
+</Project>

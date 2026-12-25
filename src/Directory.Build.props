@@ -1,0 +1,10 @@
+<Project>
+  <!-- Generated files stay out of src. -->
+  <PropertyGroup>
+    <!-- The edition of docs/ARCHITECTURE.md. The two never share a folder. -->
+    <EditionFolder Condition="'$(Edition)'=='Public'">-Public</EditionFolder>
+    <DefineConstants Condition="'$(Edition)'=='Public'">$(DefineConstants);PUBLIC_EDITION</DefineConstants>
+    <BaseIntermediateOutputPath>$(MSBuildThisFileDirectory)..\build\obj\$(MSBuildProjectName)$(EditionFolder)\</BaseIntermediateOutputPath>
+    <BaseOutputPath>$(MSBuildThisFileDirectory)..\build\bin\$(MSBuildProjectName)$(EditionFolder)\</BaseOutputPath>
+  </PropertyGroup>
+</Project>
