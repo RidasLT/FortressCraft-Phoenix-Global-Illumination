@@ -23,6 +23,18 @@ Updated 2026-12-25.
 - A stable 60 FPS at 4K is not reached, see [KNOWN_ISSUES](docs/KNOWN_ISSUES.md).
 - Everything that was put aside, with the first step for each topic: [PROJECT_RESUME.md](PROJECT_RESUME.md), "Deferred work". Among them GI beyond 52 m, the 1 m light patches, the short dark flash and the order of Exposure comp. with Control Center.
 
+## Private GitHub repository, 2026-12-25
+
+https://github.com/RidasLT/FortressCraft-Phoenix-Global-Illumination, private, branch `main`. Backup of the documents before it: `backups/2026-12-25-github/`. Logs: `logs/2026-12-25-github/`.
+
+- No code, package, installed mod or setting changed. Both test runs of `tests/Run-Tests.ps1`: 0 failures. The GPU regression was not repeated: shaders and GI are unchanged.
+- The tags `v0.1.5` and `v0.1.5-public` point to the same commit. A clean clone of it builds both released DLLs byte for byte, with one switch: "Reproduce the released DLLs" in [DEVELOPMENT](docs/DEVELOPMENT.md). Older versions have no tags, because their source was never in Git.
+- Two Releases with the unchanged ZIPs. GitHub reports the same SHA-256 as the local files.
+- Not in the repository: `backups/`, `logs/`, testing ZIPs, picture originals, `docs/reference/` and the private Gift preview. So GitHub is not a complete backup.
+- Decision: pictures are optimised copies in `docs/images/`. There is still no picture of the real menu.
+- Decision: no project board. The stored GitHub login has no right for it, and Issues with milestones are enough.
+- The predecessor repository `FortressCraft-Phoenix-Ultra-GI` is another one and was not touched.
+
 ## 0.1.5 Public Edition, prepared on 2026-12-25 at the owner's request
 
 Backup of the starting point: `backups/2026-12-25-v0.1.5-public`. Logs: `logs/2026-12-25-v0.1.5-public/`. How the two editions differ: "Editions" in [ARCHITECTURE](docs/ARCHITECTURE.md).
@@ -136,3 +148,4 @@ Completed and packaged on 2026-12-24. Results:
 | 2026-12-25 | 0.1.5 final: mushrooms as the owner chose them, full checks repeated (CPU 0 failures, GPU 290/0, 153/0, 28/0, 23/0), reports | 0.1.5 packaged; passed live; approved as stable. **Development suspended** |
 | 2026-12-25 | 0.1.5 Public Edition: second build of the same source without Live Tuning and Diagnostics, Workshop material, private Gift preview | 0.1.5-public packaged, passed offline |
 | 2026-12-25 | 0.1.5 Public Edition approved by the owner after the check in the game: copied to stable, documents and publishing steps finished. No code changed | **0.1.5-public stable**, not published |
+| 2026-12-25 | Private GitHub repository: documentation in order, Lithuanian README, pictures, two Releases, 13 Issues, checks | Repository complete. No code changed |

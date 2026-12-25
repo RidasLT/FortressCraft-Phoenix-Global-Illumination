@@ -12,23 +12,33 @@ permissions:
   contents: read
 
 jobs:
-  checks:
+  repository:
+    name: Links, privacy, versions
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 5
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Repository, links, privacy, versions
-        run: python3 tools/check-repository.py
+      - run: python3 tools/check-repository.py
+
+  module-tests:
+    # Windows, like the game: the tests also check what happens when Windows locks a settings file.
+    name: Module tests, ${{ matrix.edition }} Edition
+    runs-on: windows-latest
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { edition: Development, folder: ModuleTests }
+          - { edition: Public, folder: ModuleTests-Public }
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
       - uses: actions/setup-dotnet@v4
         with:
           dotnet-version: 10.0.x
-      - name: Module tests, Development Edition
-        run: |
-          dotnet build tests/ModuleTests -c Release
-          dotnet build/bin/ModuleTests/Release/net10.0/ModuleTests.dll
-      - name: Module tests, Public Edition
-        run: |
-          dotnet build tests/ModuleTests -c Release -p:Edition=Public
-          dotnet build/bin/ModuleTests-Public/Release/net10.0/ModuleTests.dll
+      - run: dotnet build tests/ModuleTests -c Release -p:Edition=${{ matrix.edition }}
+      - run: dotnet build/bin/${{ matrix.folder }}/Release/net10.0/ModuleTests.dll

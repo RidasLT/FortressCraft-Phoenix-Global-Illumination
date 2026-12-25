@@ -17,6 +17,10 @@ How to install, build, test, package and tune the mod. The overview is in the [R
 
 Folders that exist only on the author's PC: `build/`, `logs/`, `backups/`, `docs/reference/`, the picture originals in `docs/design/`. Reports in `docs/research/` name paths in them. That is where the raw data is, not a broken link.
 
+## GitHub Actions
+
+[checks.yml](../.github/workflows/checks.yml) runs the repository check and the module tests of both editions on GitHub's own machines, with read-only rights and no secrets. The module tests run on Windows, because one of them checks a locked settings file, which Linux does not lock. It does **not** build the plugin and does not test shaders: both need the installed game and a graphics card.
+
 ## Git workflow
 
 - One branch, `main`. Small commits with a plain description of the real change. No force-push, no rewritten history.
