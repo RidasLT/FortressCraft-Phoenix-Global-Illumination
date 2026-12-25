@@ -1,0 +1,38 @@
+Phoenix Global Illumination
+FortressCraft Phoenix 1.00d
+
+LIETUVIŠKAI
+
+Diegimas
+1. Uždarykite žaidimą.
+2. Jei modas jau buvo įdiegtas, ištrinkite aplanką
+   %LOCALAPPDATA%\ProjectorGames\FortressCraftPhoenix\Mods\InferSSD.PhoenixGlobalIllumination
+   Nustatymai yra kitur ir išliks.
+3. Išskleiskite ZIP į %LOCALAPPDATA%\ProjectorGames\FortressCraftPhoenix\Mods
+   Turi atsirasti Mods\InferSSD.PhoenixGlobalIllumination\1\mod.config
+4. Paleiskite žaidimą, įjunkite modą ir patvirtinkite įspėjimą dėl įskiepio.
+5. Vietiniame vieno žaidėjo pasaulyje paspauskite NUM *. Iš pradžių viskas išjungta.
+
+Jei turite senesnį bandomąjį rinkinį InferSSD.PhoenixReflections 0.3.4-0.3.17, jį išjunkite: jame yra tos pačios funkcijos.
+
+Pašalinimas
+Ištrinkite aplanką Mods\InferSSD.PhoenixGlobalIllumination. Žaidimo failų ir pasaulių modas nekeičia.
+Nustatymai: %USERPROFILE%\AppData\LocalLow\ProjectorGames\FortressCraftPhoenix\PhoenixGlobalIllumination
+
+ENGLISH
+
+Install
+1. Close the game.
+2. If the mod is already installed, delete the folder
+   %LOCALAPPDATA%\ProjectorGames\FortressCraftPhoenix\Mods\InferSSD.PhoenixGlobalIllumination
+   Your settings are kept elsewhere.
+3. Unpack the ZIP into %LOCALAPPDATA%\ProjectorGames\FortressCraftPhoenix\Mods
+   The file Mods\InferSSD.PhoenixGlobalIllumination\1\mod.config must exist afterwards.
+4. Start the game, enable the mod and accept the plugin confirmation.
+5. In a local single-player world press NumPad *. Everything is OFF at first.
+
+If you have an older combined test build InferSSD.PhoenixReflections 0.3.4-0.3.17, disable it: it contains the same functions.
+
+Remove
+Delete the folder Mods\InferSSD.PhoenixGlobalIllumination. The mod changes no game files and no worlds.
+Settings: %USERPROFILE%\AppData\LocalLow\ProjectorGames\FortressCraftPhoenix\PhoenixGlobalIllumination
