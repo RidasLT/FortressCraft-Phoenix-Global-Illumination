@@ -1,0 +1,34 @@
+# Checks that need neither the game nor Unity nor a graphics card.
+# The plugin build and the GPU tests need the installed game and run only on the author's PC: docs/DEVELOPMENT.md.
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Repository, links, privacy, versions
+        run: python3 tools/check-repository.py
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+      - name: Module tests, Development Edition
+        run: |
+          dotnet build tests/ModuleTests -c Release
+          dotnet build/bin/ModuleTests/Release/net10.0/ModuleTests.dll
+      - name: Module tests, Public Edition
+        run: |
+          dotnet build tests/ModuleTests -c Release -p:Edition=Public
+          dotnet build/bin/ModuleTests-Public/Release/net10.0/ModuleTests.dll
