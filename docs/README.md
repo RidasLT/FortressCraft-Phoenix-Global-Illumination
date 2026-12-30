@@ -2,11 +2,11 @@
 
 **Project author: Ridas**
 
-Start with the page in the first column that names your question. Findings stay in the original reports. This page only leads to them.
+Find your topic in the first column and follow the links in the second. The original reports retain the detailed findings.
 
 | Topic | Page |
 | --- | --- |
-| Overview, features, pictures, numbers (Lithuanian) | [README](../README.md) |
+| Overview, features, pictures and measurements | [README](../README.md) |
 | GI architecture, start and stop, light set, memory | [ARCHITECTURE](ARCHITECTURE.md), "GI in one paragraph" to "GI light set" |
 | Shaders and their contract | [0.3.13](research/GI_0_3_13_NATURAL_FALLOFF.md), `src/shaders/PhoenixUltraGI/Editor/PhoenixShaderContract.cs`, [shader builder](../tools/ShaderBuilder/Prepare.ps1) |
 | Unity rendering integration | [HDRP rendering](research/HDRP_RENDERING.md), "HDRP ownership" in [ARCHITECTURE](ARCHITECTURE.md) |
@@ -29,3 +29,26 @@ Start with the page in the first column that names your question. Findings stay 
 | Pictures and their origin | [images](images/README.md) |
 | All completed investigations | [research](research/README.md) |
 | Where the first version came from | [EXTRACTION_MANIFEST](EXTRACTION_MANIFEST.md) |
+
+## Languages and release documents
+
+English is the default. The Lithuanian originals sit beside their English versions. The two historical reports retain their original filenames and have separate English translations. Archived packages and research reports keep their original language. The [research index](research/README.md) summarises the findings in English.
+
+| English | Lietuvių |
+| --- | --- |
+| [Overview](../README.md) | [Apžvalga][intro] |
+| [Changelog](../CHANGELOG.md) | [Pakeitimai][changes] |
+| [Images](images/README.md) | [Nuotraukos][images] |
+| [Testing](testing/README.md) | [Testavimas][testing] |
+| [0.1.5 regression][regression] | [Palyginimas](release/REGRESSION.md) |
+| [0.1.2 rendering diagnostics][rendering] | [Vaizdo diagnostika](release/RENDERING_DIAGNOSTIC.md) |
+
+See also the [Public Edition changelog in Lithuanian](release/public/CHANGELOG.md), [bilingual installation instructions](release/INSTALL.txt) and [repository description and GitHub release notes][github-text]. The [owner report](release/ATASKAITA-LT.md) remains in Lithuanian.
+
+[intro]: ../README.lt.md
+[changes]: ../CHANGELOG.lt.md
+[images]: images/README.lt.md
+[testing]: testing/README.lt.md
+[regression]: release/REGRESSION.en.md
+[rendering]: release/RENDERING_DIAGNOSTIC.en.md
+[github-text]: release/GITHUB.md

@@ -1,44 +1,48 @@
-# Nuotraukos
+# Image catalogue
 
-**Projekto autorius: Ridas**
+**English** | [Lietuvių][lt]
 
-Optimizuotos kopijos be metaduomenų. Originalai nepakeisti ir lieka autoriaus kompiuteryje. Žaidimo vaizdai yra iš FortressCraft Phoenix 1.00d, 3840 × 2160, RTX 4090. Jie apkarpyti, sumažinti ir su užrašais, spalvos nekeistos.
+**Project author: Ridas**
 
-## Reklaminiai paveikslai ir eskizai (ne žaidimo nuotraukos)
+These optimised copies have their metadata removed. The author keeps the unchanged originals locally. Gameplay screenshots were captured in FortressCraft Phoenix 1.00d at 3840 × 2160 on an RTX 4090. They were cropped, resized and labelled without altering the colours.
 
-| Failas | Kas tai |
+## Promotional artwork and concept sketches
+
+| File | Description |
 | --- | --- |
-| `artwork/phoenix-gi-workshop-cover.jpg` | Pagrindinis viršelis |
-| `artwork/phoenix-gi-showcase-02.jpg` | Antras reklaminis paveikslas. Apatinėje poroje matyti Global Illumination poveikis, nors juostoje parašyta Adaptive Light Glare |
-| `artwork/concept-menu.jpg`, `artwork/concept-eye-adaptation.jpg` | Meniu eskizai. Skaičiai juose sugalvoti, tai ne matavimai ir ne tikro meniu nuotraukos |
+| `artwork/phoenix-gi-workshop-cover.jpg` | Main cover |
+| `artwork/phoenix-gi-showcase-02.jpg` | Second promotional illustration. The bottom pair shows Global Illumination despite the Adaptive Light Glare label. |
+| `artwork/concept-menu.jpg`, `artwork/concept-eye-adaptation.jpg` | Menu concepts with illustrative values. These are sketches, and the figures are placeholders. |
 
-## Žaidimo nuotraukos
+## Gameplay screenshots
 
-| Failas | Rodo | Versija | Sąlygos |
+| File | Subject | Version | Conditions |
 | --- | --- | --- | --- |
-| `gameplay/01-gi-off-on.jpg` | Raudona lempa urve, GI OFF ir ON | 0.1.2-d3 | GI Intensity 1,0x, Trace Distance 32 |
-| `gameplay/02-gi-on-cave.jpg` | Urvas su švytinčiais augalais, GI ON | 0.1.2-d3 | tos pačios |
-| `gameplay/03-gi-red-lamp.jpg` | Raudona šviesa ant sienų, GI OFF ir ON | 0.1.2-d3 | GI 1,0x, Eye Adaptation ir Natural Vision OFF |
-| `gameplay/04-gi-violet-plant.jpg` | Violetinis augalas, GI OFF ir ON | 0.1.2-d3 | tos pačios |
-| `gameplay/05-gi-green-torch.jpg` | Žalia šviesa, GI OFF ir ON | 0.1.2-d3 | tos pačios |
-| `gameplay/06-glare-violet-plant.jpg` | Adaptive Light Glare OFF ir 100 % | 0.1.5 | GI ON |
-| `gameplay/07-glare-mushroom.jpg` | Švytintis grybas: OFF, 50 % ir 100 % | 0.1.5 | GI ON |
-| `gameplay/08-eye-adaptation-natural-vision.jpg` | Eye Adaptation ir Natural Vision kartu, OFF ir ON | 0.1.5-d4 | GI ON, Adaptive Light Glare 100 % |
-| `gameplay/09-gi-light-falloff.jpg` | GI Light Falloff 0 % ir 100 % | 0.1.4-d2 | GI Intensity 1,0x, Trace Distance 32 |
+| `gameplay/01-gi-off-on.jpg` | Red lamp in a cave, GI OFF and ON | 0.1.2-d3 | GI Intensity 1.0x, Trace Distance 32 |
+| `gameplay/02-gi-on-cave.jpg` | Cave with glowing plants, GI ON | 0.1.2-d3 | Same as above |
+| `gameplay/03-gi-red-lamp.jpg` | Red light on walls, GI OFF and ON | 0.1.2-d3 | GI 1.0x, Eye Adaptation and Natural Vision OFF |
+| `gameplay/04-gi-violet-plant.jpg` | Violet plant, GI OFF and ON | 0.1.2-d3 | Same as above |
+| `gameplay/05-gi-green-torch.jpg` | Green light, GI OFF and ON | 0.1.2-d3 | Same as above |
+| `gameplay/06-glare-violet-plant.jpg` | Adaptive Light Glare OFF and 100% | 0.1.5 | GI ON |
+| `gameplay/07-glare-mushroom.jpg` | Glowing mushroom, OFF, 50% and 100% | 0.1.5 | GI ON |
+| `gameplay/08-eye-adaptation-natural-vision.jpg` | Eye Adaptation and Natural Vision together, OFF and ON | 0.1.5-d4 | GI ON, Adaptive Light Glare 100% |
+| `gameplay/09-gi-light-falloff.jpg` | GI Light Falloff at 0% and 100% | 0.1.4-d2 | GI Intensity 1.0x, Trace Distance 32 |
 
-## Techninių testų nuotraukos
+## Technical test images
 
-| Failas | Testas ir tikslas | Versija | Radinys |
+| File | Test and purpose | Version | Finding |
 | --- | --- | --- | --- |
-| `testing/01-gi-stability-0-50-100.jpg` | GI Stability 0, 50 ir 100 %, po 6 kadrus. Ar triukšmas mažėja prie pulsuojančios lempos | 0.1.2-d3, LIVE | Triukšmas 6,4 / 2,0 / 2,0 %. Vieno kadro nuotraukos nėra (juodas langelis) |
-| `testing/02-indirect-view-edges.jpg` | Tos pačios vietos kadrai diagnostikai. Ieškota lenktų kraštų ant lygios sienos | 0.1.2-d1, LIVE | Kraštai matyti, priežastis nenustatyta. Vėliau rasti tik su GI Stability 0 % |
-| `testing/03-sun-in-hall-before-after.jpg` | Saulė ant salės grindų prieš pataisymą ir po jo | 0.1.2-d3 ir d5, LIVE | Klaida ištaisyta d5 |
-| `testing/04-falloff-live-0-100.jpg` | GI Light Falloff 0 ir 100 %, kamera užrakinta | 0.1.4-d2, LIVE | Tolimi paviršiai tamsesni, šuolių nėra |
-| `testing/05-glare-mushroom-too-dark-d3.jpg` | Adaptive Light Glare grybui, OFF ir 100 % | 0.1.5-d3, LIVE | **Nepavykęs žingsnis:** grybas per tamsus. Ištaisyta 0.1.5 |
-| `testing/06-glare-steps-d3.jpg` | Glare Reduction 0–100 % violetiniam augalui | 0.1.5-d3, LIVE | Ryškumas mažėja palaipsniui, augalas lieka švytintis |
-| `testing/07-gpu-falloff-tunnel-0-50-100.jpg` | GPU regresijos 21 scena, tunelis, 0, 50 ir 100 % | 0.1.5, OFFLINE | Dėsnis atitinka tikslų skaičiavimą |
-| `testing/08-gpu-regression-scenes.jpg` | GPU regresijos 4, 5 ir 3 scenos: urvas, durys, smėlis ir sniegas | 0.1.5, OFFLINE | Visos scenos: 290 patikrinimų, 0 klaidų |
+| `testing/01-gi-stability-0-50-100.jpg` | GI Stability at 0%, 50% and 100%, 6 frames each, testing noise reduction near a pulsing lamp | 0.1.2-d3, LIVE | Noise measured 6.4 / 2.0 / 2.0%. One capture is missing (black tile). |
+| `testing/02-indirect-view-edges.jpg` | Diagnostic frames from one location to check for curved edges on a flat wall | 0.1.2-d1, LIVE | Edges visible, cause unknown. Later seen only at GI Stability 0%. |
+| `testing/03-sun-in-hall-before-after.jpg` | Sunlight on the hall floor before and after the fix | 0.1.2-d3 and d5, LIVE | Fixed in d5 |
+| `testing/04-falloff-live-0-100.jpg` | GI Light Falloff at 0% and 100%, camera locked | 0.1.4-d2, LIVE | Distant surfaces darkened without abrupt changes. |
+| `testing/05-glare-mushroom-too-dark-d3.jpg` | Adaptive Light Glare on a mushroom, OFF and 100% | 0.1.5-d3, LIVE | **Failed test.** Mushroom too dark. Fixed in 0.1.5. |
+| `testing/06-glare-steps-d3.jpg` | Glare Reduction from 0–100% on a violet plant | 0.1.5-d3, LIVE | Brightness decreased gradually and the plant kept glowing. |
+| `testing/07-gpu-falloff-tunnel-0-50-100.jpg` | GPU regression scene 21, tunnel at 0%, 50% and 100% | 0.1.5, OFFLINE | Falloff matched the exact calculation. |
+| `testing/08-gpu-regression-scenes.jpg` | GPU regression scenes 4, 5 and 3, showing a cave, doorway, sand and snow | 0.1.5, OFFLINE | Across all scenes, 290 checks and 0 failures |
 
-GPU regresijos vaizdas turi keturias dalis: tiesioginė, krintanti atspindėta, atsispindėjusi ir galutinė šviesa. Tai mūsų šešėliuoklių rezultatas testinėje scenoje, ne žaidimo vaizdas.
+Each GPU regression image shows four stages of lighting in a synthetic scene rendered by the mod’s shaders — direct light, incoming bounced light, outgoing reflected light and final lighting. These images were generated outside the game.
 
-**Ko nėra:** tikro nustatymų meniu nuotraukos ir Natural Vision atskirai. Jų nesugalvojome ir žaidimo dėl jų neleidome.
+**Missing images** include the actual settings menu and Natural Vision in isolation. No images were fabricated and the game was never launched to fill these gaps.
+
+[lt]: README.lt.md

@@ -2,7 +2,7 @@
 
 **Project author: Ridas**
 
-This is a private repository. Work starts only when Ridas asks for it. Development is suspended after 0.1.5: see [PROJECT_RESUME](PROJECT_RESUME.md).
+This repository is public. Write public documentation and release notes in English first. Keep links to Lithuanian versions up to date. Work starts only when Ridas asks for it. Development is suspended after 0.1.5: see [PROJECT_RESUME](PROJECT_RESUME.md).
 
 1. Read [AGENTS](AGENTS.md). Its rules hold for people and for AI agents.
 2. Check the open Issues and [KNOWN_ISSUES](docs/KNOWN_ISSUES.md). Do not repeat an investigation recorded in [docs/research](docs/research/README.md).

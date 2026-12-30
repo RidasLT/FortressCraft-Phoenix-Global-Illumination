@@ -20,6 +20,12 @@ One native FortressCraft Phoenix mod: Global Illumination, Eye Adaptation with N
 - `InferSSD` (mod ID, namespaces, file and package names) is a technical identifier, not the author. Do not rename it, and do not change released files because of it.
 - No AI agent is an author. AI help may be mentioned as help.
 
+## Documentation languages
+
+- English is the primary language for the public GitHub repository. Keep the root README.md in English. Write public documentation, the repository description and future GitHub release notes in English first.
+- Lithuanian is an optional additional language. Keep the two README language links visible near the top and pointing to each other. Document translated pages in docs/README.md. Keep headings, links, captions, technical terms, commands, measurements and evidence labels accurate across languages.
+- Keep owner-facing agent reports in Lithuanian. Preserve historical evidence and released files. Language policy grants no permission to publish or change repository visibility.
+
 ## GLOBAL PROJECT MAINTENANCE · directory structure
 
 | Path | Use |
@@ -70,7 +76,7 @@ Before changing a released version, copy its source and tests to `backups/<date>
 - Never launch the game or Steam, start Unity, use AI Computer Use or create virtual machines without explicit authorization.
 - Never modify native game files, other mods, other projects, player saves or existing Steam Workshop items.
 - Do not install into the game's `Mods` folder without authorization. By default the owner installs the ZIP.
-- Do not commit, push, tag, publish a Release or upload without the owner's request. The repository is **private** (https://github.com/RidasLT/FortressCraft-Phoenix-Global-Illumination) and stays so. Never force-push, never rewrite history, never change the global Git settings. Do not copy game code, Unity package sources or other proprietary files into the project.
+- Do not commit, push, tag, publish a Release or upload without the owner's request. Never change the visibility of https://github.com/RidasLT/FortressCraft-Phoenix-Global-Illumination. The original instructions described it as private. It was public when checked on 2026-12-30. Never force-push, never rewrite history, never change the global Git settings. Do not copy game code, Unity package sources or other proprietary files into the project.
 - Final reports are in Lithuanian, short, with exact paths.
 
 ## Agent coordination

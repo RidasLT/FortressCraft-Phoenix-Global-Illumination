@@ -2,7 +2,11 @@
 
 **Project author: Ridas**
 
-Updated 2026-12-25.
+## English documentation · 2026-12-30
+
+Ridas approved English as the default language and authorised the English repository description and release notes for both 0.1.5 editions. The [documentation index](docs/README.md) links the Lithuanian originals and English translations. This documentation update leaves the mod, release packages and tags unchanged. The repository was public at the time of review.
+
+## Build status recorded on 2026-12-25
 
 | Item | State |
 | --- | --- |

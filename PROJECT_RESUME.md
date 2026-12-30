@@ -12,7 +12,7 @@ Development is suspended after 0.1.5 by the owner's decision of 2026-12-25. This
 | Latest testing version | the same package, `releases/testing/v0.1.5/`. All versions: [releases/README.md](releases/README.md) |
 | Steam Workshop | **0.1.5 Public Edition**, the same source without Live Tuning, `releases/stable/v0.1.5-public/`, approved by the owner on 2026-12-25 after a check in the game. Workshop item 3862933689, uploaded with `tools/WorkshopUpload` and public since 2026-12-25: [docs/workshop/README.md](docs/workshop/README.md). Source of this state: `backups/2026-12-25-v0.1.5-public-final/` |
 | Results, what passed where | [PROJECT_STATUS.md](PROJECT_STATUS.md), [docs/release/ATASKAITA-LT.md](docs/release/ATASKAITA-LT.md) (Lithuanian, for the owner) |
-| Source | this folder, `src/`. Private GitHub repository: https://github.com/RidasLT/FortressCraft-Phoenix-Global-Illumination. Its history starts with 0.1.5; older released states are folders in `backups/` with checksums, only on the owner's PC |
+| Source | this folder, `src/`. GitHub repository (public when checked on 2026-12-30): https://github.com/RidasLT/FortressCraft-Phoenix-Global-Illumination. Its history starts with 0.1.5; older released states are folders in `backups/` with checksums, only on the owner's PC |
 | Final backup | `backups/v0.1.5-final/`: one archive, its manifest, checksums and the result of the restore test |
 | Game it was made for | FortressCraft Phoenix 1.00d, Unity 6000.2.7f2, HDRP 17.2, D3D12 |
 

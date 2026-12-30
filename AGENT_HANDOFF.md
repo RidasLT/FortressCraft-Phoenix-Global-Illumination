@@ -2,11 +2,15 @@
 
 **Project author: Ridas**
 
+**2026-12-30 · English documentation.** Ridas authorised publication of the English documentation, [repository description and release notes][github-text]. Keep [both languages](docs/README.md) linked. The authorisation covers documentation only. Existing release files and tags stay unchanged.
+
+[github-text]: docs/release/GITHUB.md
+
 State on 2026-12-25: **0.1.5 is finished, passed offline and live, and is approved by the owner as stable. Development is suspended: [PROJECT_RESUME.md](PROJECT_RESUME.md). Begin nothing without a new request of the owner.**
 
 **0.1.5 Public Edition:** run in the game and approved by the owner on 2026-12-25, copied to `releases/stable/v0.1.5-public/`. Uploaded on 2026-12-25 on the owner's explicit order as Workshop item 3862933689 (https://steamcommunity.com/sharedfiles/filedetails/?id=3862933689), public since the same day. The installed `mod.config` has the new description and so differs from the ZIP on purpose. Keep `WorkshopFileId.config` in the mod folder (copy in `releases/workshop/v0.1.5/`). An upload needs the owner's order each time. No more code changes now: a new menu design comes later, with Codex, see "Menu design" in [PROJECT_RESUME.md](PROJECT_RESUME.md).
 
-**GitHub:** the private repository https://github.com/RidasLT/FortressCraft-Phoenix-Global-Illumination holds the source, tests, documents and the two stable Releases. Commit and push only on the owner's request. Open work is in its Issues; nothing of it is approved. Large raw data stays local, see [DEVELOPMENT](docs/DEVELOPMENT.md).
+**GitHub:** the repository https://github.com/RidasLT/FortressCraft-Phoenix-Global-Illumination holds the source, tests, documents and the two stable Releases. Commit and push only on the owner's request. Open work is in its Issues; nothing of it is approved. Large raw data stays local, see [DEVELOPMENT](docs/DEVELOPMENT.md).
 
 ## What was done
 

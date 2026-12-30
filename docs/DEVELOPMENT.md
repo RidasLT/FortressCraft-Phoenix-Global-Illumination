@@ -2,7 +2,7 @@
 
 **Project author: Ridas**
 
-How to install, build, test, package and tune the mod. The overview is in the [README](../README.md) (Lithuanian), the design in [ARCHITECTURE](ARCHITECTURE.md), the rules in [AGENTS](../AGENTS.md).
+How to install, build, test, package and tune the mod. The overview is in the [README](../README.md) ([Lietuvių][lt]), the design in [ARCHITECTURE](ARCHITECTURE.md), the rules in [AGENTS](../AGENTS.md).
 
 ## What a clone contains, and what it does not
 
@@ -74,3 +74,5 @@ Needs the .NET 10 SDK, PowerShell 7, Python 3, the installed game (default path 
 Reference results of 0.1.5: module 48964, world 413, share and loader 169, text widths 366, exposure, vision, glare and live 547, Live Tuning tool 33, encoding 0 faults, kernels 28, reference 153, scenes 290, diagnostics 23. No failures. Public Edition: module 48943, world 413, share, loader and DLL 128, text widths 278.
 
 The shader bundle is prebuilt (`src/shaders/prebuilt`). It needs a rebuild only when a file in `src/shaders/PhoenixUltraGI` changes: see `tools/ShaderBuilder/Prepare.ps1`.
+
+[lt]: ../README.lt.md

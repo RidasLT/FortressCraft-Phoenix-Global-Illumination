@@ -7,7 +7,7 @@
 | 0.1.5, both editions | yes |
 | older | no |
 
-Report a problem to Ridas in a private Issue of this repository. Do not write passwords, tokens or a full `Player.log` into it: the log can contain personal paths and account data.
+Report security concerns to Ridas privately. If GitHub offers private vulnerability reporting for this repository, use it. Keep sensitive details out of public issues. Never include passwords, tokens or a full `Player.log` in a report. The log can contain personal paths and account data.
 
 ## What the mod does
 
